@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="0xlakhe — personal portfolio of dev. Python, Go and TypeScript projects: a gold-shop inventory dashboard, a document chatbot, a URL health checker, and more.">
+  <title>0xlakhe — dev</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="0xlakhe — back to top">
+      <span class="brand-mark" aria-hidden="true">0x</span>
+      <span class="brand-name">0xlakhe</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <p class="eyebrow"><span aria-hidden="true">$</span> whoami</p>
+      <h1 id="hero-heading">Hello — this is dev<span class="cursor" aria-hidden="true"></span></h1>
+      <p class="hero-handle">GitHub: <a href="https://github.com/0xlakhe">0xlakhe</a></p>
+      <p class="hero-intro">
+        I build small, working software and put it on GitHub — REST APIs, a
+        document chatbot, a URL health checker, and full-stack dashboards in
+        Python, Go, and TypeScript. This page collects the clearest examples.
+      </p>
+      <p class="hero-actions">
+        <a class="button button-primary" href="#projects">See the projects</a>
+        <a class="button button-ghost" href="mailto:0xlakhe@gmail.com">0xlakhe@gmail.com</a>
+      </p>
+      <dl class="hero-facts">
+        <div>
+          <dt>Public repos</dt>
+          <dd>50</dd>
+        </div>
+        <div>
+          <dt>Main languages</dt>
+          <dd>Python · Go · TypeScript</dd>
+        </div>
+        <div>
+          <dt>Currently</dt>
+          <dd>Learning &amp; building in public</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <p class="section-label">01 — About</p>
+      <h2 id="about-heading">Code first, claims second</h2>
+      <div class="prose">
+        <p>
+          Everything below links to a real repository under
+          <a href="https://github.com/0xlakhe">github.com/0xlakhe</a>, and the
+          descriptions describe what is actually in those repos — readmes,
+          source files, and all. No invented employers, credentials, or
+          testimonials: the work is the proof.
+        </p>
+        <p>
+          The mix is mostly backend-leaning full-stack work: authenticated
+          APIs in Django and FastAPI, a React front end for a gold-shop
+          inventory dashboard, Go programs built on the standard library
+          (a worker-pool URL checker, a web crawler, a document-chat app
+          with retrieval), and TypeScript/React interfaces.
+        </p>
+        <p>
+          I keep learning by shipping small things end to end — schema,
+          auth, API, UI — then moving on to the next one.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="projects" aria-labelledby="projects-heading">
+      <p class="section-label">02 — Projects</p>
+      <h2 id="projects-heading">Selected work</h2>
+      <p class="section-note">
+        Six repositories that show the range. Filter by primary language —
+        every card links to the source on GitHub.
+      </p>
+
+      <div class="filters" role="group" aria-label="Filter projects by language">
+        <button type="button" class="filter-button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="filter-button" data-filter="python" aria-pressed="false">Python</button>
+        <button type="button" class="filter-button" data-filter="go" aria-pressed="false">Go</button>
+        <button type="button" class="filter-button" data-filter="typescript" aria-pressed="false">TypeScript</button>
+      </div>
+      <p class="filter-status" id="filter-status" role="status" aria-live="polite">Showing all 6 projects.</p>
+
+      <ol class="project-list">
+        <li class="project-card" data-language="python">
+          <p class="project-index" aria-hidden="true">01</p>
+          <h3><a href="https://github.com/0xlakhe/gold_shop">gold_shop</a></h3>
+          <p class="project-lang"><span class="dot dot-python" aria-hidden="true"></span>Python — pinned on my profile</p>
+          <p>
+            Gold Shop Inventory: a full-stack inventory dashboard for gold
+            and silver shops. Authenticated (JWT) stock management, sold-item
+            tracking, daily metal-price entries, and dashboard summaries for
+            current stock and monthly sales. FastAPI + PostgreSQL +
+            SQLAlchemy backend; React front end.
+          </p>
+          <p class="project-links">
+            <a href="https://github.com/0xlakhe/gold_shop">Source on GitHub</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://gold-shop-zeta.vercel.app/dashboard">Live demo</a>
+          </p>
+        </li>
+
+        <li class="project-card" data-language="go">
+          <p class="project-index" aria-hidden="true">02</p>
+          <h3><a href="https://github.com/0xlakhe/document_chatbot">document_chatbot</a></h3>
+          <p class="project-lang"><span class="dot dot-go" aria-hidden="true"></span>Go + React</p>
+          <p>
+            DocChat: upload a <code>.txt</code> or <code>.pdf</code>, have
+            its text extracted, chunked, and embedded (Voyage AI), stored as
+            vectors — then ask questions and get answers grounded in the
+            retrieved chunks via a Claude-compatible LLM. Go backend serves
+            the React front end.
+          </p>
+          <p class="project-links">
+            <a href="https://github.com/0xlakhe/document_chatbot">Source on GitHub</a>
+          </p>
+        </li>
+
+        <li class="project-card" data-language="go">
+          <p class="project-index" aria-hidden="true">03</p>
+          <h3><a href="https://github.com/0xlakhe/url_health_checker_go">url_health_checker_go</a></h3>
+          <p class="project-lang"><span class="dot dot-go" aria-hidden="true"></span>Go — standard library only</p>
+          <p>
+            URL Health Checker: paste one or many websites and get UP/DOWN,
+            status code, and latency for each. Built on Go&rsquo;s
+            <code>net/http</code> with a worker pool that checks up to 20
+            URLs concurrently, exposed as a small JSON API
+            (<code>POST /api/check</code>) behind a single static page.
+          </p>
+          <p class="project-links">
+            <a href="https://github.com/0xlakhe/url_health_checker_go">Source on GitHub</a>
+          </p>
+        </li>
+
+        <li class="project-card" data-language="typescript">
+          <p class="project-index" aria-hidden="true">04</p>
+          <h3><a href="https://github.com/0xlakhe/ai-website-builder">ai-website-builder</a></h3>
+          <p class="project-lang"><span class="dot dot-typescript" aria-hidden="true"></span>TypeScript · React · Vite · Tailwind</p>
+          <p>
+            The React + TypeScript client for an AI website builder: an
+            editor panel beside a live project preview, with home, my
+            projects, community, preview, and pricing pages, routed with
+            React Router and styled with Tailwind CSS.
+          </p>
+          <p class="project-links">
+            <a href="https://github.com/0xlakhe/ai-website-builder">Source on GitHub</a>
+          </p>
+        </li>
+
+        <li class="project-card" data-language="python">
+          <p class="project-index" aria-hidden="true">05</p>
+          <h3><a href="https://github.com/0xlakhe/fastapi_todo">fastapi_todo</a></h3>
+          <p class="project-lang"><span class="dot dot-python" aria-hidden="true"></span>Python · FastAPI</p>
+          <p>
+            An authenticated todo API: bearer-token auth with per-user
+            ownership, and create / list / update / delete endpoints for
+            todos, split across auth and todo routers with a lifespan-managed
+            database initialisation.
+          </p>
+          <p class="project-links">
+            <a href="https://github.com/0xlakhe/fastapi_todo">Source on GitHub</a>
+          </p>
+        </li>
+
+        <li class="project-card" data-language="python">
+          <p class="project-index" aria-hidden="true">06</p>
+          <h3><a href="https://github.com/0xlakhe/django-blog">django-blog</a></h3>
+          <p class="project-lang"><span class="dot dot-python" aria-hidden="true"></span>Python · Django</p>
+          <p>
+            A Django blog with user registration, login, and profiles.
+            Posts use class-based views with pagination; creating, editing,
+            and deleting a post requires login, and only a post&rsquo;s
+            author can update or delete it.
+          </p>
+          <p class="project-links">
+            <a href="https://github.com/0xlakhe/django-blog">Source on GitHub</a>
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <p class="section-label">03 — Skills</p>
+      <h2 id="skills-heading">What the repos show</h2>
+      <p class="section-note">
+        Derived from the languages and frameworks across my public
+        repositories — each item is exercised by a project above.
+      </p>
+      <ul class="skill-list">
+        <li>
+          <h3>Python backends</h3>
+          <p>Django (class-based views, auth, templates) and FastAPI (routers, bearer auth), plus PostgreSQL via SQLAlchemy in the gold-shop dashboard.</p>
+        </li>
+        <li>
+          <h3>Go programs</h3>
+          <p>Standard-library HTTP servers, concurrent worker pools, JSON APIs, and a crawler with sequential and pooled modes.</p>
+        </li>
+        <li>
+          <h3>TypeScript / React front ends</h3>
+          <p>Vite + React + TypeScript interfaces with React Router and Tailwind CSS, from editor/preview layouts to protected dashboard pages.</p>
+        </li>
+        <li>
+          <h3>APIs &amp; auth</h3>
+          <p>REST endpoints with token auth (JWT / bearer), per-user data isolation, and conventional CRUD surface area.</p>
+        </li>
+        <li>
+          <h3>Working with LLMs</h3>
+          <p>A retrieval pipeline end to end: extract → chunk → embed → vector search → answer, wired to a Claude-compatible endpoint.</p>
+        </li>
+        <li>
+          <h3>Shipping &amp; iterating</h3>
+          <p>50 public repositories since December 2025 — small complete tools, front-end exercises, and larger full-stack builds.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <p class="section-label">04 — Contact</p>
+      <h2 id="contact-heading">Get in touch</h2>
+      <p class="prose">
+        The fastest way to reach me is email — or browse the code and open
+        an issue on the repo itself.
+      </p>
+      <ul class="contact-list">
+        <li>
+          <span class="contact-key">Email</span>
+          <a href="mailto:0xlakhe@gmail.com">0xlakhe@gmail.com</a>
+        </li>
+        <li>
+          <span class="contact-key">GitHub</span>
+          <a href="https://github.com/0xlakhe">github.com/0xlakhe</a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      <span class="brand-mark" aria-hidden="true">0x</span>
+      0xlakhe · Hello, this is dev.
+    </p>
+    <p class="footer-note">
+      Built by hand as plain HTML, CSS, and JavaScript — no build step.
+      <a href="https://github.com/0xlakhe?tab=repositories">All 50 repositories</a>
+    </p>
+    <p class="footer-note">© <span id="year">2026</span> 0xlakhe</p>
+  </footer>
+</body>
+</html>
