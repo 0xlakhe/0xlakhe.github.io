@@ -28,7 +28,6 @@ Everything visible on the page is plain text in these files:
 | --- | --- |
 | Headline, intro, about text | `index.html` — the `<section class="hero">` and `<section id="about">` blocks |
 | Projects (title, description, links, language) | `index.html` — one `<li class="project-card">` per project in `<ol class="project-list">` |
-| Skills list | `index.html` — the `<ul class="skill-list">` in the Skills section |
 | Email / GitHub links (contact + hero) | `index.html` — search for `0xlakhe@gmail.com` and `github.com/0xlakhe` |
 | Colours, layout, typography | `style.css` — colours live in the `:root` block at the top |
 | Project filter behaviour | `script.js` (progressive enhancement — the page works without it) |
