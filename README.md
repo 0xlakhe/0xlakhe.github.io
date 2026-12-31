@@ -34,7 +34,7 @@ Everything visible on the page is plain text in these files:
 | Project filter behaviour | `script.js` (progressive enhancement — the page works without it) |
 
 Adding a project: copy an existing `<li class="project-card">`, set
-`data-language` to `python`, `go`, or `typescript`, and update the text and
+`data-language` to `python` or `go`, and update the text and
 the `https://github.com/0xlakhe/<repo>` links.
 
 ## Previewing locally
